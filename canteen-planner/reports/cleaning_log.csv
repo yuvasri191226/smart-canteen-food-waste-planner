@@ -1,0 +1,9 @@
+row,service_date,item_id,issue,raw_value,corrected_value
+130,2026-08-27,veg_puff,missing leftover,,0
+223,2026-09-15,chicken_biryani,missing leftover,,12
+309,2026-10-01,curd_rice,reconciliation mismatch,10.0,7
+343,2026-10-08,chicken_biryani,missing leftover,,0
+464,2026-10-31,variety_rice,missing leftover,,0
+532,2026-11-13,veg_puff,reconciliation mismatch,18.0,15
+548,2026-11-17,variety_rice,reconciliation mismatch,5.0,2
+609,2026-11-28,curd_rice,missing leftover,,0

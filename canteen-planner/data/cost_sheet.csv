@@ -1,0 +1,7 @@
+item_id,unit_cost,price,penalty_multiplier,shelf_life_hours
+veg_meals,35,60,1.0,4
+chicken_biryani,60,100,1.0,4
+variety_rice,22,40,1.0,4
+curd_rice,18,30,1.0,3
+veg_puff,10,18,1.0,6
+samosa,7,12,1.0,4

@@ -1,0 +1,1 @@
+{"time": "20261211_104345", "seed": 42, "chosen": "gradient_boosting", "features": ["event_flag", "day_of_week", "lag_1", "lag_week", "rolling_mean_5", "was_stockout", "day_working", "day_exam", "day_holiday", "item_veg_meals", "item_chicken_biryani", "item_variety_rice", "item_curd_rice", "item_veg_puff", "item_samosa"], "train_rows": 414, "valid_rows": 108, "holdout_rows": 108}

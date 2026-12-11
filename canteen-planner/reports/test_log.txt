@@ -1,0 +1,59 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /home/claude/canteen-planner
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 12 items
+
+tests/test_acceptance.py::test_at01_sellout_is_not_full_demand PASSED    [  8%]
+tests/test_acceptance.py::test_at02_cancelled_event_changes_advice PASSED [ 16%]
+tests/test_acceptance.py::test_at03_higher_penalty_prepares_more PASSED  [ 25%]
+tests/test_acceptance.py::test_reconciliation PASSED                     [ 33%]
+tests/test_acceptance.py::test_bad_file_is_rejected PASSED               [ 41%]
+tests/test_acceptance.py::test_closed_day_prepares_nothing PASSED        [ 50%]
+tests/test_acceptance.py::test_every_page_loads[Overview] PASSED         [ 58%]
+tests/test_acceptance.py::test_every_page_loads[Prep Sheet] PASSED       [ 66%]
+tests/test_acceptance.py::test_every_page_loads[Analytics] PASSED        [ 75%]
+tests/test_acceptance.py::test_every_page_loads[What-if] PASSED          [ 83%]
+tests/test_acceptance.py::test_every_page_loads[Data Check] PASSED       [ 91%]
+tests/test_acceptance.py::test_every_page_loads[Settings] PASSED         [100%]
+
+==================================== PASSES ====================================
+___________________ test_at02_cancelled_event_changes_advice ___________________
+----------------------------- Captured stdout call -----------------------------
+                 event  cancelled
+item_id                          
+veg_meals          121        111
+chicken_biryani     84         78
+variety_rice        62         56
+curd_rice           45         42
+veg_puff            56         51
+samosa              67         61
+____________________ test_at03_higher_penalty_prepares_more ____________________
+----------------------------- Captured stdout call -----------------------------
+                 qty_low  qty_high  waste_low  waste_high
+item_id                                                  
+veg_meals            106       118         57         252
+chicken_biryani       75        83         68         282
+variety_rice          52        61         30         128
+curd_rice             40        45         16          57
+veg_puff              48        55         12          46
+samosa                58        65          6          29
+_______________________ test_every_page_loads[Overview] ________________________
+----------------------------- Captured stderr call -----------------------------
+------------------------------ Captured log call -------------------------------
+______________________ test_every_page_loads[Prep Sheet] _______________________
+----------------------------- Captured stderr call -----------------------------
+------------------------------ Captured log call -------------------------------
+_______________________ test_every_page_loads[Analytics] _______________________
+----------------------------- Captured stderr call -----------------------------
+------------------------------ Captured log call -------------------------------
+________________________ test_every_page_loads[What-if] ________________________
+----------------------------- Captured stderr call -----------------------------
+------------------------------ Captured log call -------------------------------
+______________________ test_every_page_loads[Data Check] _______________________
+----------------------------- Captured stderr call -----------------------------
+------------------------------ Captured log call -------------------------------
+_______________________ test_every_page_loads[Settings] ________________________
+----------------------------- Captured stderr call -----------------------------
+------------------------------ Captured log call -------------------------------
+============================== 12 passed in 5.10s ==============================
